@@ -1,0 +1,6 @@
+/var/
+.DS_Store
+
+__pycache__/
+*.pyc
+/config.local.php
