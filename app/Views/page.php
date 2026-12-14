@@ -60,8 +60,8 @@ $disclosureAreas = [
 
 <aside class="disclosure-bar" aria-label="AI contribution">
     <details class="wrap">
-        <summary>AI declaration: idea and features by me · code generated or assisted by AI</summary>
-        <p>The project idea, features and business model are my own. AI (Codex, Claude and ChatGPT) generated most of the code, helped me debug, and paraphrased some of my sentences in the website text. The hero and product photos are AI-generated illustrations. <?= e($disclosureAreas[$page] ?? $disclosureAreas['notfound']) ?> were produced with AI. <a class="text-link" href="<?= e(url('ai-declaration')) ?>">Read the full AI declaration</a></p>
+        <summary>AI declaration: 55% AI · 45% me (overall project)</summary>
+        <p>I came up with the idea, features and business rules, and directed the build. AI tools (Codex, Claude and ChatGPT) wrote the code to my specifications, helped me debug and deploy, and polished some of my website text. Product and hero images were made with AI image tools. On this page, AI tools built the <?= e(lcfirst($disclosureAreas[$page] ?? $disclosureAreas['notfound'])) ?>. <a class="text-link" href="<?= e(url('ai-declaration')) ?>">Read the full AI declaration</a></p>
     </details>
 </aside>
 <main id="main" class="wrap content">
@@ -468,15 +468,16 @@ $disclosureAreas = [
 <div class="declaration">
 <section class="panel" aria-labelledby="ai-summary">
     <h2 id="ai-summary">Summary</h2>
-    <p>The project idea, features and business model are my own. AI generated most of the code, helped me debug, and paraphrased some of my sentences in the website text. The hero and product photos are AI-generated illustrations, not real supplier photos.</p>
+    <p>I designed MedSupply: the idea, the features, the business rules and the look. I directed AI tools to build it, then tested and corrected each version on the live server. The code itself was written by AI tools from my instructions. Product and hero images were made with AI image tools and are not real supplier photos.</p>
+    <p><strong>Overall split: 55% AI · 45% me.</strong> AI share: writing the code, tests and database, debugging and deployment help, and polishing text. My share: the idea and proposal, features and business rules, design direction, testing and corrections, the walkthrough video and the client agreement.</p>
 </section>
 <section class="panel" aria-labelledby="ai-tools">
     <h2 id="ai-tools">Tools used and what they did</h2>
     <ul>
-        <li><strong>OpenAI Codex:</strong> generated the PHP code, database schema, tests and page layout, and helped review and verify them.</li>
-        <li><strong>Claude (Anthropic):</strong> helped with debugging, deploying to the school server, and paraphrasing website text and documentation.</li>
-        <li><strong>ChatGPT (OpenAI):</strong> assisted with the stylesheet.</li>
-        <li><strong>AI image generation:</strong> the hero image and the eight product photos.</li>
+        <li><strong>OpenAI Codex:</strong> wrote the PHP code, database schema, tests and page layout to my specifications, and helped review and verify them.</li>
+        <li><strong>Claude (Anthropic):</strong> helped with debugging, deploying to the school server, and polishing website text and documentation.</li>
+        <li><strong>ChatGPT (OpenAI):</strong> helped write the stylesheet.</li>
+        <li><strong>AI image tools:</strong> made the hero image and the eight product photos.</li>
     </ul>
 </section>
 <section class="panel" aria-labelledby="ai-mine">
@@ -484,7 +485,8 @@ $disclosureAreas = [
     <ul>
         <li>The business idea and the approved project proposal.</li>
         <li>The features: retail ordering, verified business accounts with bulk pricing, reorders, licence review, stock and expiry tracking, and order tracking.</li>
-        <li>The visual direction, testing, feedback on each version, and the decisions on what to keep or change.</li>
+        <li>The visual direction, testing on the live server, feedback on each version, and the decisions on what to keep or change.</li>
+        <li>The walkthrough video and the client agreement.</li>
     </ul>
 </section>
 <section class="panel" aria-labelledby="ai-data">

@@ -59,10 +59,13 @@ Private settings (database login, Paystack test key) go in `config.local.php`, w
 
 ## AI declaration
 
-The project idea, features and business model are my own. AI (Codex, Claude and ChatGPT) generated most of the code, helped me debug, and paraphrased some of my sentences in the website text. The hero and product photos are AI-generated illustrations.
+**Overall split: 55% AI · 45% me.**
 
-- **OpenAI Codex** generated the PHP code, database schema, tests and page layout, and helped review them.
-- **Claude** helped with debugging, deploying to the school server, and paraphrasing text.
-- **ChatGPT** assisted with the stylesheet.
+I designed MedSupply: the idea, the features, the business rules and the look. I directed AI tools to build it, then tested and corrected each version on the live server. The code itself was written by AI tools from my instructions. Product and hero images were made with AI image tools.
+
+- **OpenAI Codex** wrote the PHP code, database schema, tests and page layout to my specifications, and helped review them.
+- **Claude** helped with debugging, deploying to the school server, and polishing text.
+- **ChatGPT** helped write the stylesheet.
+- **My share:** the idea and proposal, features and business rules, design direction, testing and corrections, the walkthrough video and the client agreement.
 
 The live site has a full AI declaration page, linked from every page's banner and footer.
